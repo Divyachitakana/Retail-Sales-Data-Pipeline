@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Dataset
+Retail_Order_Lines.csv
+
+# Generated output
+output/
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
